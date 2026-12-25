@@ -38,6 +38,18 @@ I’m pursuing IT support and help desk opportunities, with a long-term goal of 
   - C++ • Docker Compose • TCP • Redis Hardening
   - Found and closed an exposed database port, and fixed two scanner bugs with tests.
 
+- ⌨️ [**Keylogger Lab**](https://github.com/AnsowarA/keylogger-lab)
+  - Python • Docker • pynput • Responsible Testing
+  - Tested log rotation and webhook delivery against synthetic keystrokes only, never a real keyboard.
+
+- 🛡️ [**SSH Brute-Force Detector**](https://github.com/AnsowarA/ssh-brute-force-detector)
+  - Python • Docker • Log Parsing • Dry-Run Automation
+  - Wrote a sliding-window attack detector from a project brief; defaults to dry-run so an automated response can't lock out an admin.
+
+- 📰 [**Security News Scraper**](https://github.com/AnsowarA/security-news-scraper)
+  - Python • SQLite • RSS • CVE Extraction
+  - Built an RSS-based CVE collector with dedup and search from a project brief, with no HTML scraping.
+
 <h2>⚙️ Home Lab & Infrastructure</h2>
 
 - 🖥️ [**Cybersecurity & Infrastructure Home Lab**](https://github.com/AnsowarA/Cybersecurity-Home-Lab)
