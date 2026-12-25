@@ -2,7 +2,7 @@
 
 **IT Support | Help Desk | Cybersecurity**
 
-I’m pursuing IT support and help desk opportunities, with a long-term goal of moving into cybersecurity. My projects cover ticketing workflows, Active Directory, troubleshooting, networking, and security monitoring.
+I'm pursuing IT support and help desk opportunities, with a long-term goal of moving into cybersecurity. My projects cover ticketing workflows, Active Directory, troubleshooting, networking, and security monitoring.
 
 <h2>🖥️ Help Desk / IT Support Projects</h2>
 
@@ -34,9 +34,11 @@ I’m pursuing IT support and help desk opportunities, with a long-term goal of 
 
 - 🛡️ [**Wazuh SIEM Home Lab**](https://github.com/AnsowarA/Wazuh-SIEM-Home-Lab)
   - Wazuh • Windows 11 • MITRE ATT&CK • Threat Hunting • Vulnerability Detection
+  - Enrolled two Windows 11 endpoints, ran threat hunting and vulnerability detection, and mapped findings to MITRE ATT&CK.
 
 - 🔍 [**Vulnerability Management Lab**](https://github.com/AnsowarA/Nessus-Vulnerability-Management-Lab)
   - Nessus • Kali Linux • Metasploitable
+  - Ran credentialed scans against Ubuntu Server, remediated roughly 69 findings, and verified the fix with a rescan.
 
 - #️⃣ [**Hash Identifier Lab**](https://github.com/AnsowarA/hash-identifier-lab)
   - Python • Docker • pytest • Password Hash Formats
@@ -55,8 +57,8 @@ I’m pursuing IT support and help desk opportunities, with a long-term goal of 
   - Tested log rotation and webhook delivery against synthetic keystrokes only, never a real keyboard.
 
 - 🛡️ [**SSH Brute-Force Detector**](https://github.com/AnsowarA/ssh-brute-force-detector)
-  - Python • Docker • Log Parsing • Dry-Run Automation
-  - Wrote a sliding-window attack detector from a project brief; defaults to dry-run so an automated response can't lock out an admin.
+  - Python • Docker • Log Parsing • Tiered Escalation • Slack/Email/AbuseIPDB Alerts
+  - Wrote a sliding-window attack detector with tiered escalation and real Slack, email, and AbuseIPDB alerting, still defaulting to dry-run so an automated response can't lock out an admin.
 
 - 📰 [**Security News Scraper**](https://github.com/AnsowarA/security-news-scraper)
   - Python • SQLite • RSS • CVE Extraction
