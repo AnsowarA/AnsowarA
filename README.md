@@ -4,7 +4,7 @@
 
 I’m pursuing IT support and help desk opportunities, with a long-term goal of moving into cybersecurity. My projects cover ticketing workflows, Active Directory, troubleshooting, networking, and security monitoring.
 
-<h2>🖥️ IT Support Projects</h2>
+<h2>🖥️ Help Desk / IT Support Projects</h2>
 
 - 🎫 [**osTicket Docker Help Desk Lab**](https://github.com/AnsowarA/osTicket-Docker-Help-Desk-Lab)
   - Docker • osTicket • MariaDB • SLA Configuration • Agent Access • Ticket Transfers
