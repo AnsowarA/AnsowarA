@@ -26,6 +26,10 @@ I’m pursuing IT support and help desk opportunities, with a long-term goal of 
 - 🔍 [**Vulnerability Management Lab**](https://github.com/AnsowarA/Nessus-Vulnerability-Management-Lab)
   - Nessus • Kali Linux • Metasploitable
 
+- #️⃣ [**Hash Identifier Lab**](https://github.com/AnsowarA/hash-identifier-lab)
+  - Python • Docker • pytest • Password Hash Formats
+  - Ran and tested a hash identification tool in Docker, added a JSON output option with tests, and documented its limitations.
+
 <h2>⚙️ Home Lab & Infrastructure</h2>
 
 - 🖥️ [**Cybersecurity & Infrastructure Home Lab**](https://github.com/AnsowarA/Cybersecurity-Home-Lab)
