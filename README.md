@@ -50,6 +50,20 @@ I’m pursuing IT support and help desk opportunities, with a long-term goal of 
   - Python • SQLite • RSS • CVE Extraction
   - Built an RSS-based CVE collector with dedup and search from a project brief, with no HTML scraping.
 
+### 💻 Help Desk / IT Support Projects
+
+- 🎫 [**Ticket Triage & SLA Tracker**](https://github.com/AnsowarA/ticket-triage-tracker)
+  - Python • Docker • pytest
+  - Classified tickets by keyword and tracked business-hours SLA deadlines, catching a breached P1 in a daily digest.
+
+- 👥 [**User Provisioning Toolkit**](https://github.com/AnsowarA/user-provisioning-toolkit)
+  - Python • LDAP • Docker Compose • Audit Logging
+  - Automated new-hire onboarding and offboarding against a real directory, including username-collision handling.
+
+- 🖥️ [**System Health Report Generator**](https://github.com/AnsowarA/system-health-reporter)
+  - Python • psutil • Docker
+  - Built a ticket-ready health report that flags low disk space, memory pressure, and pending security updates.
+
 <h2>⚙️ Home Lab & Infrastructure</h2>
 
 - 🖥️ [**Cybersecurity & Infrastructure Home Lab**](https://github.com/AnsowarA/Cybersecurity-Home-Lab)
