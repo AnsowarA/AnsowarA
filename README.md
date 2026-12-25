@@ -30,6 +30,14 @@ I’m pursuing IT support and help desk opportunities, with a long-term goal of 
   - Python • Docker • pytest • Password Hash Formats
   - Ran and tested a hash identification tool in Docker, added a JSON output option with tests, and documented its limitations.
 
+- 🧱 [**HTTP Security Headers Lab**](https://github.com/AnsowarA/http-headers-scanner-lab)
+  - Python • Docker Compose • nginx • Security Headers
+  - Scanned a default web server, added six security headers, and rescanned to verify the fix.
+
+- 🔌 [**Port Scanner Lab**](https://github.com/AnsowarA/simple-port-scanner-lab)
+  - C++ • Docker Compose • TCP • Redis Hardening
+  - Found and closed an exposed database port, and fixed two scanner bugs with tests.
+
 <h2>⚙️ Home Lab & Infrastructure</h2>
 
 - 🖥️ [**Cybersecurity & Infrastructure Home Lab**](https://github.com/AnsowarA/Cybersecurity-Home-Lab)
